@@ -1,14 +1,12 @@
-# ICT Praktijkdag - [Maak je eigen AI-assistent](https://www.ictdag.be/48/aanbod/sessie/102)
+# Maak je eigen AI-assistent
 
 Workshop materiaal voor het bouwen van AI-applicaties met Python en Streamlit.
 
-**Datum:** 2 februari 2026
-
-**Lesgever:** Wim Casteels - [wimcasteels.be](https://wimcasteels.be)
+**Datum:** 3 februari 2026
 
 ![AI Assistent voorbeeld](AI-assistent.png)
 
-**Live demo:** [ict-praktijkdag-ai-assistent.streamlit.app](https://ict-praktijkdag-ai-assistent.streamlit.app/)
+**Live demo:** [rickandmortychat.streamlit.app](https://rickandmortychat.streamlit.app/)
 
 ## Workshop volgen via GitHub Codespaces
 
